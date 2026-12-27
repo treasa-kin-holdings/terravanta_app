@@ -16,7 +16,7 @@ jobs:
           STATUS=$(curl -s -o /dev/null -w "%{http_code}" \
             -H "apikey: ${{ secrets.SUPABASE_ANON_KEY }}" \
             -H "Authorization: Bearer ${{ secrets.SUPABASE_ANON_KEY }}" \
-            "${{ secrets.SUPABASE_URL }}/rest/v1/YOUR_TABLE_NAME?select=*&limit=1")
+            "${{ secrets.SUPABASE_URL }}/rest/v1/profiles?select=*&limit=1")
 
           echo "HTTP Status: $STATUS"
 
